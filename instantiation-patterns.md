@@ -4,33 +4,43 @@
 
 ### How it works
 * created by a function
-  `var makeAnimal = function(species, name) {};`
+  ```
+  var makeAnimal = function(species, name) {};
+  ```
 
 * inside function, declare empty object 
-  `var makeAnimal = function(species) {
+  ```
+  var makeAnimal = function(species) {
     var animal = {};
-  };`
+  };
+  ```
 
 * define the properties on that object
-  `var makeAnimal = function(species) {
+  ```
+  var makeAnimal = function(species) {
     var animal = {};
     animal.species = species;
-  };`
+  };
+  ```
 
 * methods are defined the same way
-  `var makeAnimal = function(species) {
+  ```
+  var makeAnimal = function(species) {
     var animal = {};
     animal.species = species;
     animal.growl = function() { console.log('grrrr') };
-  };`
+  };
+  ```
 
 * return that object
-  `var makeAnimal = function(species) {
+  ```
+  var makeAnimal = function(species) {
     var animal = {};
     animal.species = species;
     animal.growl = function() { console.log('grrrr') };
     return animal;
-  };`
+  };
+  ```
 
 ### Pros
 * intuitive and easy-to-understand for JavaScript beginners
