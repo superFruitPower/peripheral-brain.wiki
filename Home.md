@@ -7,7 +7,7 @@
 * [[pros and cons of JavaScript]]
 * [[vs. other languages]]
 * [[event loop]]
-* [[scope|scope in JavaScript]] / [[closures|closures in JavaScript]]
+* [[scope and closures]]
 * [[loops]]
 * [[hoisting]]
 * [[instantiation patterns]]
