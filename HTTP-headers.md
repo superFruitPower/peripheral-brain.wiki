@@ -3,7 +3,7 @@
 ## Headers
   * Field to give additional data about HTTP message
   * Often grouped into by context:
-    -General
-    -Request
-    -Response
-    -Entity
+    *General
+    *Request
+    *Response
+    *Entity
